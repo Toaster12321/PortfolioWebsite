@@ -55,6 +55,11 @@ nav ul a:hover
     opacity : 1;
 }
 
+nav svg{
+    font-size: 3em;
+    color: white
+}
+
 
 .logo
 {
@@ -103,6 +108,13 @@ span
     background: #5272ff;
     background-clip: text;
     color: transparent;
+}
+
+span2{
+    background: #99abff;
+    background-clip: text;
+    color: transparent;
+    font-weight: bolder;
 }
 
 #menu
@@ -177,7 +189,7 @@ section{
 
 p a:visited
 {
-    color: rgb(10, 0, 146);
+    color: rgb(9, 0, 140);
 }
 
 p a:link
@@ -186,7 +198,7 @@ p a:link
 }
 
 p a:hover {
-  color: rgb(6, 0, 86);
+  color: rgb(3, 0, 46);
 }
 
 .skills ul{
@@ -223,7 +235,7 @@ span.skills-icon{
     display: flex;
     align-items: center;
     justify-content: space-evenly;
-    gap: 10em;
+    gap: 3em;
 }
 
 .about-box h1{
@@ -245,8 +257,11 @@ span.skills-icon{
 
 .swiper{
     width: 350%;
+    max-width: 100%;
     height: fit-content;
     border-radius: 1em;
+    overflow: hidden;
+    position: relative;
 }
 
 .swiper-slide img{
@@ -282,6 +297,8 @@ b{
 }
 
 .header2{
+    display: flex;
+    justify-content: center;
     text-align: center;
     font-size: 3em;
     margin: 0.5em 0;
@@ -289,10 +306,18 @@ b{
 
 .projects-container{
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 40rem), 20rem));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 40rem));
     justify-content: center;
     gap: 4em;
 }
+
+.projects-container2{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 40rem));
+    justify-content: start;
+    gap: 4em;
+}
+
 
 .box{
     border: 3px solid rgb(12, 55, 121);
@@ -348,4 +373,249 @@ b{
 
 .box-swiper .swiper-pagination-bullet-active{
     background: white;
+}
+
+#contact{
+    background-color: rgb(19, 48, 58);
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2em;
+}
+
+form .input-box{
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    gap: 1em;
+}
+
+.input-box span{
+    font-size: 1.5em;
+}
+
+form input{
+    font-size: 1.3em;
+    padding: 1em 5em;
+    border-radius: 0.5em;
+    border: none;
+    outline: none;
+}
+
+form input:focus{
+    background: rgb(231, 231, 231);
+}
+
+#submit-button{
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    color: rgb(0, 0, 0);
+    gap: 10px;
+}
+
+#form-message{
+    display: flex;
+    height: 240px;
+    width: 500px;
+    padding: 15px;
+    padding-left: 30px;
+    border-radius: 20px;
+    flex-direction: column;
+    align-items: baseline;
+    gap: 1em;
+    font-size: 1.2em;
+}
+
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2em;
+    bottom: 0;
+    background-color: rgb(15, 39, 47);
+    width: 100%;
+    padding: 5em 15%;
+}
+
+.footer-header{
+    font-size: 2em;
+}
+
+.col-left{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.social-icons{
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+    transition: 0.2s ease-in-out;
+    cursor: pointer;
+    font-size: 2em;
+}
+
+.social-icons svg:hover{
+    color: white;
+}
+
+.social-icons a:visited{
+    color: black;
+}
+
+.col-box{
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+.col-box span{
+    font-size: 1.2em;
+}
+
+footer a{
+    font-size: 1.2em;
+}
+
+@media(max-width: 968px){
+    section{
+        padding: 8em 15%;
+    }
+    .swiper
+    {
+        width: 100%
+    }
+    nav .btn{
+        display: none;
+    }
+    
+    #menu{
+        display: block;
+    }
+    nav{
+        position: fixed;
+        width:100%;
+        height: 30%;
+        padding: 2em 15%;
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+        justify-content: space-between;
+        background-color: rgba(15, 15, 15, 0.8);
+        backdrop-filter: blur(10px);
+        z-index : 1000;
+    }
+    
+    nav .links{
+        position: absolute;
+        top: 100%;
+        width: 100%;
+        right: 0;
+        padding: 1em 3em;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        background: rgba(0,0,0,0.9);
+        display: none;
+    }
+
+    nav .links a{
+        margin: 1em 0;
+        display: block;
+        font-size: 1em;
+        color: white;
+    }
+    nav .links.active{
+        display: block;
+    }
+
+    #home h1{
+        font-size: 4em;
+    }
+
+    #home h3{
+        font-size: 2em;
+    }
+
+    #home img{
+        width: 24vw;
+    }
+
+    #about{
+        flex-direction: column;
+    }
+    #about img{
+        width: 32vw;
+    }
+    #about h1{
+        font-size: 3em;
+    }
+    #about ul{
+        font-size: 1em;
+    }
+    #godot-logo
+    {
+        max-width: 15px;
+        height: 20px;
+    }
+    #cplus-logo
+    {
+        max-width: 15px;
+        height: 20px;
+    }
+    .skills
+    {
+        gap: 1em;
+    }
+}
+
+@media(max-width: 768px){
+    #home h1{
+        font-size: 2.5em;
+    }
+
+    #home h3{
+        font-size: 1.5em;
+    }
+
+    #home img{
+        width: 32vw;
+    }
+
+    #about .skills{
+        gap : 3em;
+    }
+
+    #projects .header{
+        font-size: 3em;
+    }
+
+    #contact .header{
+        font-size: 3em;
+    }
+
+    #contact .input-box span{
+        font-size: 1.2em;
+    }
+
+    .input-box input{
+        padding : 0.5em 1em;
+    }
+
+    footer{
+        flex-direction: column;
+        gap: 5em;
+        align-items: baseline;
+    }
+
+
 }
