@@ -187,9 +187,9 @@ section{
 }
 
 
-p a:visited
+.col-box a:visited
 {
-    color: rgb(9, 0, 140);
+    color: rgb(177, 172, 253);
 }
 
 p a:link
@@ -197,7 +197,16 @@ p a:link
     color: rgb(0, 166, 255);
 }
 
-p a:hover {
+.col-box a:hover {
+  color: rgb(3, 0, 46);
+}
+
+.box a:visited
+{
+    color: rgb(177, 172, 253);
+}
+
+.box a:hover {
   color: rgb(3, 0, 46);
 }
 
@@ -224,6 +233,10 @@ span.skills-icon{
 
 .skills ul li:hover{
     transform: translateX(10px);
+}
+
+.skills ul li span:hover{
+    color:rgb(87, 75, 255);
 }
 
 .about-box h2{
@@ -463,6 +476,14 @@ footer{
     font-size: 2em;
 }
 
+.info-box p a:visited{
+    color: rgb(177, 172, 253);
+}
+
+.info-box p a:hover{
+    color: rgb(3, 0, 46);
+}
+
 .social-icons svg:hover{
     color: white;
 }
@@ -483,6 +504,37 @@ footer{
 
 footer a{
     font-size: 1.2em;
+}
+
+@media(max-width: 1940px){
+    .projects-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 35rem));
+    justify-content: center;
+    gap: 4em;
+}
+
+.projects-container2{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 35rem));
+    justify-content: start;
+    gap: 4em;
+}
+
+
+.box{
+    border: 3px solid rgb(12, 55, 121);
+    border-radius: 0.5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    object-fit: cover;
+    padding: 3em;
+    gap: 2em;
+    color: white;
+    transition: 0.3s ease-in-out;
+}
 }
 
 @media(max-width: 968px){
